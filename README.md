@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hello, I'm Desmond Koomson
 
-<!--
-**dkoomson05-gif/dkoomson05-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+Governance, risk, and security compliance practitioner translation controls into engineering. My background spans Governance and Compliance (ISO 27001, 27701, 42001, SOC 2, etc,.) and automating evidence collection, continuous monitoring, and compliance-as-code workflows, replacing manual processes with repeatable, scriptable, auditor-ready outputs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Frameworks & Standards:
+`ISO 27001` · `ISO 42001` · `NIST CSF` · `NIST 800-53` · `CIS Controls v8` · `ISO 27701` · `SOC 2` 
+
+## Education
+
+- University of Texas at El Paso M.Sc Mathematic (UTEP, 2020).
+- University of Texas at El Paso Graduate Certificate, Big Data Analytics (UTEP, 2020).
+
+## Where to Find Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nkonu)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/relevantGRC)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/channel/UClRL3C3I8eWrlbISV1n1Bgg)
+
+## Projects
+
+*In Development*
+
+Building an environment focused on GRC engineering skill development. The lab is structured around real compliance workflows, not just spinning up services.
+
+### Audit & Evidence Collection Tools
+
+- **[IAM Audit](https://github.com/relevantGRC/grc-suite/tree/main/AWS/iam-audit):** Audits AWS IAM users for MFA compliance and credential hygiene
+- **[S3 Audit](https://github.com/relevantGRC/grc-suite/tree/main/AWS/s3-audit):** Audits S3 buckets for encryption, public access, and versioning
+- **[Compliance Report](https://github.com/relevantGRC/grc-suite/tree/main/AWS/compliance_report):** Aggregates compliance data into structured reports with pass/fail summary.
+
+
+## Technical Stack
+
+| Category | Technologies |
+| -- | -- |
+| **Cloud** | AWS (CloudTrail, Config, IAM, KMS, Lambda, S3, Security Hub), Azure, GCP |
+| **Languages** | Python, Bash, AWS CLI, Z shell (zsh) |
+| **Infrastructure as Code** | AWS CloudFormation, Terraform, checkov |
+| **Policy-as-Code** | OPA/Rego, Checkov, Conftest |
+| **CI/CD** | GitHub Actions, GitLab |
+| **IAM & IGA** | Access Reviews, Privileged Access Monitoring, RBAC, Least Privilege, SSO |
+| **Compliance** | ISO (27001, 27701, 27017/18, 42001), SOC 2, CJIS Security Policy,FedRAMP, NIST 800-53, NIST CSF|
+
+## Currently Learning
+
+- Studying GRC Engineering patterns: control mapping, evidence automation, policy-as-code
+- Terraform for IaC deployments
+- Open Policy Agent (OPA) and Rego for policy-as-code enforcement
+
+## Writing
+
+
+*Compliance isn’t documentation. it’s continous, operational and engineered.*
