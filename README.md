@@ -9,8 +9,7 @@ Governance, risk, and security compliance practitioner translation controls into
 
 ## Education
 
-- University of Texas at El Paso M.Sc Mathematic (UTEP, 2020).
-- University of Texas at El Paso Graduate Certificate, Big Data Analytics (UTEP, 2020).
+- University of Texas at El Paso M.Sc Mathematic (UTEP, 2016).
 
 ## Where to Find Me
 
